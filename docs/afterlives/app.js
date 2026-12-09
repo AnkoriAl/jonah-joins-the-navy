@@ -108,7 +108,7 @@ function renderEnding(mode){
   setPressed('ending', mode);
   const frame = mode === 'song'
     ? {quote:'<span lang="he" dir="rtl">שָׁם הוּא עוֹשֶׂה מֶחְקָר עַל צִמְחֵי הַקִּיקָיוֹן</span>', label:'The song, last line', text:'A medal and a job. The plant becomes a research subject, and nothing is left open.', people:['Jonah', 'The navy', 'The Technion']}
-    : {quote:'<span lang="he" dir="rtl">וַאֲנִי לֹא אָחוּס עַל־נִינְוֵה</span>', label:'Jonah 4:11', text:'God asks about a city and its animals. The book stops before Jonah answers.', people:['Jonah', 'God', '120,000 people of Nineveh', 'Many animals']};
+    : {quote:'<span lang="he" dir="rtl">וַאֲנִי לֹא אָחוּס עַל־נִינְוֵה</span>', label:'Jonah 4:11', text:'God speaks about a city and its animals, in words most readers take as a question. The book stops before Jonah answers.', people:['Jonah', 'God', '120,000 people of Nineveh', 'Many animals']};
   $('#ending-frame').innerHTML = `<div><p class="ending-quote">${frame.quote}</p><p class="frame-label">${esc(frame.label)}</p></div>
     <div><p>${esc(frame.text)}</p><ul class="people">${frame.people.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>`;
 }

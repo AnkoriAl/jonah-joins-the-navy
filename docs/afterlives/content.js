@@ -20,7 +20,7 @@ export const sources = {
   listing70: {group:'tv', kind:'primary', title:'Television listing for Friday 4 September 1970', meta:'למרחב · 4 September 1970 · National Library of Israel', text:'Lists “במזל כוכב” for 21:30 that evening.', href:NLI+'lmrv/1970/09/04/01/article/41'},
   repeat70: {group:'tv', kind:'primary', title:'Television listing for Tuesday 8 September 1970', meta:'למרחב · 8 September 1970 · National Library of Israel', text:'Marks the Lavie and Shani episode as a repeat at 20:15. So the song was on the only channel twice in five days.', href:NLI+'lmrv/1970/09/08/01/article/64'},
   program: {group:'tv', kind:'primary', title:'The full surviving programme', meta:'YouTube upload, 2014 · the Jonah number runs from about 30:15 to 32:08', text:'Shows where the song sits inside the episode. The upload is later than the broadcast and carries rebroadcast overlays.', href:'https://www.youtube.com/watch?v=dqG-n1rUMTg&t=1815s'},
-  clip: {group:'tv', kind:'primary', title:'The 1:55 clip we watched in class', meta:'Arik Lavie, from the 1970 programme · later YouTube upload', text:'Opens with the refrain. Going by its on-screen subtitles, it does not include the stanza where Jonah cannot swim and volunteers. The upload date does not date the performance.', href:'https://www.youtube.com/watch?v=E4hRF0R1T-s'},
+  clip: {group:'tv', kind:'primary', title:'The 1:55 clip from the 1970 programme', meta:'Arik Lavie, from the 1970 programme · later YouTube upload', text:'Opens with the refrain. Going by its on-screen subtitles, it does not include the stanza where Jonah cannot swim and volunteers. The upload date does not date the performance.', href:'https://www.youtube.com/watch?v=E4hRF0R1T-s'},
   gefen: {group:'tv', kind:'primary', title:'Dorit Gefen, “משפחה של כוכבים”', meta:'על המשמר · 11 September 1970 · p. 9', text:'The only 1970 review I found that names the song. She criticises the programme as a whole and praises Lavie’s delivery in “יונה הנביא”, even in a beat style. One critic, not an audience.', href:NLI+'ahr/1970/09/11/01/article/68'},
   boshes: {group:'tv', kind:'primary', title:'Hedda Boshes, “‘במזל כוכב’ ללא מזל”', meta:'הארץ · 6 September 1970', text:'A negative review of the episode. Praises the couple as performers, faults Lavie as director. Does not name the Jonah song.', href:NLI+'haretz/1970/09/06/01/article/40'},
   rosenblum: {group:'tv', kind:'primary', title:'Doron Rosenblum, “כוכבים נופלים למים”', meta:'דבר · 8 September 1970', text:'A negative review that calls the humour dated. Does not name the Jonah song.', href:NLI+'dav/1970/09/08/01/article/97'},
@@ -61,15 +61,16 @@ export const sources = {
   kings: {group:'bible', kind:'primary', title:'2 Kings 14:25', meta:'Mechon Mamre', text:'The only verse that calls Jonah son of Amittai “הנביא”. He promises Jeroboam II that Israel’s border will be restored.', href:'https://mechon-mamre.org/p/pt/pt09b14.htm'},
   isaiah: {group:'bible', kind:'primary', title:'Isaiah 51:9', meta:'Sefaria', text:'Names Rahav and Tanin together as sea monsters God defeated. Neither name appears in Jonah.', href:'https://www.sefaria.org/Isaiah.51.9-10'},
   pre: {group:'bible', kind:'primary', title:'Pirkei de-Rabbi Eliezer 10', meta:'Sefaria', text:'The midrash furnishes the fish: Jonah enters it like a great synagogue, its eyes are like windows, and a pearl gives him light. A precedent, not a proven influence on Almagor.', href:'https://www.sefaria.org/Pirkei_DeRabbi_Eliezer.10'},
-  bob: {group:'bible', kind:'scholarship', title:'Steven Bob, Go to Nineveh: Medieval Jewish Commentaries on the Book of Jonah', meta:'Course reading, week 4 · Ibn Ezra on 1:12, p. 28', text:'Ibn Ezra reads Jonah’s “pick me up and throw me into the sea” as a wish to die. I cite only that first clause, since translations of the next sentence differ.', href:'https://jtsa.instructure.com/courses/4435/files/554900?wrap=1'},
+  bob: {group:'bible', kind:'scholarship', title:'Steven Bob, Go to Nineveh: Medieval Jewish Commentaries on the Book of Jonah', meta:'Course reading, week 4 · Rashi p. 10; Ibn Ezra pp. 28, 38; Radak pp. 51, 61', text:'Rashi on 2:1: the first fish was roomy, so Jonah did not pray until he was moved into a cramped one (p. 10). Ibn Ezra reads “pick me up and throw me into the sea” (1:12) as a wish to die (p. 28; I cite only that first clause, since translations of the next sentence differ), and says of the kikayon that nobody knows what it is and there is no need to know (p. 38). Radak reads וימן as an assignment and cites Pirkei de-Rabbi Eliezer: the fish was appointed from the sixth day of creation (p. 51); on 4:6 he quotes Rabbah bar bar Hannah claiming to have seen a kikayon (p. 61).', href:'https://jtsa.instructure.com/courses/4435/files/554900?wrap=1'},
 
   // Course readings
   millar: {group:'course', kind:'scholarship', title:'Suzanna Millar, “Animals in the Book of Jonah”', meta:'Course preprint, week 8 · pp. 3–4', text:'Where a reader expects a Leviathan or Tannin, Jonah gives a plain fish: “the monstrous is replaced with the mundane” (p. 3). On וימן as appointment (p. 4, with her caveat).', href:'https://www.research.ed.ac.uk/en/publications/animals-in-the-book-of-jonah'},
+  cooper: {group:'course', kind:'scholarship', title:'Alan Cooper, “In Praise of Divine Caprice: The Significance of the Book of Jonah”', meta:'In Among the Prophets, ed. P. R. Davies and D. J. A. Clines (JSOT Press, 1993), 144–163 · course reading', text:'Argues that God’s last line, 4:11, can be read as a statement, “As for me, I do not care about Nineveh”, and prefers that reading in light of Nahum (p. 158). The book itself gives no grounds for choosing, since it simply ends.', href:'https://jtsa.instructure.com/courses/4435/files/554906?wrap=1'},
   sherwood: {group:'course', kind:'scholarship', title:'Yvonne Sherwood, “Cross-Currents in the Book of Jonah”', meta:'Biblical Interpretation 6, no. 1 (1998): 49–79 · course reading, week 3', text:'Calls the furnished fish of Pirkei de-Rabbi Eliezer “a Judaised version of Captain Nemo” (p. 65). A parallel to the song, not a source for it.', href:'https://doi.org/10.1163/156851598X00228'},
   cogan: {group:'course', kind:'scholarship', title:'Mordechai Cogan, “The Book of Jonah”', meta:'TheTorah.com, 2024 · course reading, week 2', text:'Calls the Jonah of 2 Kings “the jingoistic prophet” of border expansion (course PDF, p. 7) and reads the book as recasting him. An essay, not peer-reviewed.', href:'https://jtsa.instructure.com/courses/4435/files/554907?wrap=1'},
   marcus: {group:'course', kind:'scholarship', title:'David Marcus, From Balaam to Jonah, ch. 7', meta:'Course reading, week 2 · pp. 152, 157', text:'Notes that the book never calls Jonah a prophet (p. 152), and that despite his reluctance he “meets with huge success” (p. 157).', href:'https://jtsa.instructure.com/courses/4435/files/554919?wrap=1'},
   boase: {group:'course', kind:'scholarship', title:'Elizabeth Boase and Sarah Agnew, “Whispered in the Sound of Silence”', meta:'The Bible and Critical Theory 12, no. 1 (2016): 4–22 · course reading, week 6', text:'Criticise readings that fill the book’s silences with comfort (pp. 16–19). I use them to ask what the song’s cheerful ending leaves out.', href:'https://jtsa.instructure.com/courses/4435/files/554910?wrap=1'},
-  band: {group:'course', kind:'scholarship', title:'Arnold J. Band, “Swallowing Jonah: The Eclipse of Parody”', meta:'Prooftexts 10, no. 2 (1990): 177–195', text:'Reads Jonah as parody; Jonah is “nominally a prophet” (p. 192), and the book makes worn images literal (p. 187). Band was Almagor’s doctoral adviser at UCLA, but the article does not mention him, and I don’t suggest any influence.', href:'https://www.jstor.org/stable/20689271'},
+  band: {group:'course', kind:'scholarship', title:'Arnold J. Band, “Swallowing Jonah: The Eclipse of Parody”', meta:'Prooftexts 10, no. 2 (1990): 177–195', text:'Reads Jonah as parody; Jonah is “nominally a prophet” (p. 192), and the book makes worn images literal (p. 187). Band is reported to have been Almagor’s doctoral adviser at UCLA, but the article does not mention him, and I don’t suggest any influence.', href:'https://www.jstor.org/stable/20689271'},
 
   // Israeli song and culture
   cohn: {group:'culture', kind:'scholarship', title:'Naomi Cohn Zentner, “Singing the Bible with a Modern Inflection”', meta:'Journal of Synagogue Music 34 (2009): 171–97 · on Dr. Enlow’s recommendation', text:'Classes this song among “lighthearted songs” that relocate Bible stories “with good humor” to the military (pp. 180–181). Her date for the song, 1968, has no source, and her plot summary is loose, so I use her only for the classification.'},
@@ -89,7 +90,7 @@ export const passages = {
     he: 'וַיָּקָם יוֹנָה לִבְרֹחַ תַּרְשִׁישָׁה מִלִּפְנֵי יְהוָה', en: 'Jonah got up to flee to Tarshish, away from the LORD.',
     bible: 'God sends Jonah to Nineveh. He gets up and runs the other way, toward Tarshish, and pays his fare on a ship.',
     song: 'Jonah enlists in the navy, takes a seamanship course, gets a rank and boards a destroyer called “אח״י תרשיש”, INS Tarshish.',
-    change: 'The place he fled to becomes the name of the ship he serves on. In class we asked why JPS renders 1:3 as fleeing “from the LORD’s service”. In the song, flight from service becomes enlistment.',
+    change: 'The place he fled to becomes the name of the ship he serves on. JPS renders 1:3 as fleeing “from the LORD’s service”. In the song, flight from service becomes enlistment.',
     lens: 'Zakovitch and Shinan list Tarshish among the names Israeli seafaring took from Jonah, and cite this song for the joke (pp. 19, 31).',
     sources: ['jonah', 'zs']
   },
@@ -108,15 +109,15 @@ export const passages = {
     bible: 'God appoints the fish. Jonah is inside for three days and three nights and prays a psalm that never mentions the fish. At God’s word the fish spits him out.',
     song: 'The navy buys a giant fish in England. Jonah hangs a hammock between the spleen and the kidneys, oils the liver, fires a torpedo by pulling the large intestine and uses the throat as a periscope.',
     change: 'The book gives a prayer and no interior. The song gives an interior and no prayer.',
-    lens: 'Pirkei de-Rabbi Eliezer 10 already furnishes the fish, with window-like eyes and a pearl for light; Sherwood calls it “a Judaised version of Captain Nemo” (p. 65). Millar: “the monstrous is replaced with the mundane” (p. 3).',
-    sources: ['jonah', 'pre', 'sherwood', 'millar']
+    lens: 'Pirkei de-Rabbi Eliezer 10 already furnishes the fish, with window-like eyes and a pearl for light; Sherwood calls it “a Judaised version of Captain Nemo” (p. 65). Millar: “the monstrous is replaced with the mundane” (p. 3). Rashi on 2:1: the first fish was so roomy that Jonah did not pray until God moved him into a cramped one (Bob, p. 10).',
+    sources: ['jonah', 'pre', 'sherwood', 'millar', 'bob']
   },
   city: {
     name: 'Nineveh becomes a port', ref: 'Jonah 3:1–10',
     he: 'עוֹד אַרְבָּעִים יוֹם וְנִינְוֵה נֶהְפָּכֶת', en: 'Forty more days, and Nineveh will be overturned.',
     bible: 'Five words of prophecy. The whole city fasts, from the king to the animals, and God relents.',
     song: 'Jonah looks through the periscope and steers to the port of Nineveh “בְּבִטָּחוֹן”, with confidence. The song says nothing about the city’s people.',
-    change: 'In class we called the jump from 2:11 to 3:1 a giant textual gap: how did he get to Nineveh, and where did he land? The song fills that gap with navigation, and drops the city’s repentance.',
+    change: 'The jump from 2:11 to 3:1 leaves a large gap in the text: how did he get to Nineveh, and where did he land? The song fills that gap with navigation, and drops the city’s repentance.',
     lens: 'Marcus notes that the book’s Jonah, for all his reluctance, “meets with huge success” (p. 157). The song’s success is getting there.',
     sources: ['jonah', 'marcus'],
     limit: 'The song mentions a torpedo and later Nineveh. It does not say that Nineveh is attacked.'
@@ -127,13 +128,13 @@ export const passages = {
     bible: 'God appoints a kikayon to shade Jonah, then a worm that kills it. Jonah wants to die. God asks whether he should not care about a city of 120,000 people and many animals. Jonah does not answer.',
     song: 'After a commendation, “צוללן מספר אחת”, Jonah is discharged and goes to the Technion to research kikayon plants.',
     change: 'The plant that leads to God’s question becomes a field of study, and the question is gone.',
-    lens: 'Boase and Agnew criticise readings that fill the book’s silences with comfort (pp. 16–19).',
-    sources: ['jonah', 'boase']
+    lens: 'Boase and Agnew criticise readings that fill the book’s silences with comfort (pp. 16–19). Ibn Ezra on 4:6: nobody knows what the kikayon is, and there is no need to know (Bob, p. 38).',
+    sources: ['jonah', 'boase', 'bob']
   }
 };
 
 export const videos = {
-  clip: {id:'E4hRF0R1T-s', title:'Arik Lavie, “יונה הנביא” (the class clip)', note:'1:55. Footage from “במזל כוכב”, catalogued as broadcast on 4 September 1970. This is a later upload, not the broadcast itself.', url:'https://www.youtube.com/watch?v=E4hRF0R1T-s'},
+  clip: {id:'E4hRF0R1T-s', title:'Arik Lavie, “יונה הנביא” (the 1970 clip)', note:'1:55. Footage from “במזל כוכב”, catalogued as broadcast on 4 September 1970. This is a later upload, not the broadcast itself.', url:'https://www.youtube.com/watch?v=E4hRF0R1T-s'},
   program: {id:'dqG-n1rUMTg', start:1815, title:'The song inside the full 1970 programme', note:'The Jonah number starts at about 30:15 and ends at about 32:08. The upload carries later rebroadcast overlays.', url:'https://www.youtube.com/watch?v=dqG-n1rUMTg&t=1815s'},
   upload: {id:'uE9T7OACcjY', title:'The LP audio, as Almagor posted it in 2012', note:'Posted 16 March 2012, 2:48, under the new title. A 2012 upload of the record, not a new recording.', url:'https://www.youtube.com/watch?v=uE9T7OACcjY'}
 };
