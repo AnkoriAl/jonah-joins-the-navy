@@ -182,9 +182,11 @@ export default function App() {
   },[reduced,ready,presenter,viewport]);
 
   const sources=<footer ref={footer} className="references" id="references">
+    <a className="recording-link" href="./afterlives/index.html">Explore the song in Israeli society <span aria-hidden="true">↗</span></a>
+    <p>1970 television, the 1975 record, and the 2012 collected lyric: historical settings, social questions, biblical comparisons, and the research evidence.</p>
     <p className="eyebrow">The song and its sources</p>
     <h2>A prophet, an unexpected career</h2>
-    <p>An original visual adaptation of Dan Almagor’s <span lang="he" dir="rtl">הצוללן העברי הראשון</span>. Music by Albert Piamenta; performed by Arik Lavie. The published edition identifies a 1971 television performance.</p>
+    <p>An original visual adaptation of Dan Almagor’s <span lang="he" dir="rtl">הצוללן העברי הראשון</span>. Music by Albert Piamenta; performed by Arik Lavie. The class film is identified within <a href="https://www.kan.org.il/content/archive1/vod/p-670859/s1/674606/" target="_blank" rel="noreferrer">Bemazal Kochav, catalogued as 4 September 1970</a>. The lyric edition’s separate 1971 performance credit remains unresolved.</p>
     <p>Each scene pairs a brief Hebrew excerpt from the song with a working English translation. Notes explain the Technion, kikayon, and imagined port. The closing question comes from the biblical book of Jonah, after the song’s ending.</p>
     <a id="listen" className="recording-link" href="https://www.youtube.com/watch?v=E4hRF0R1T-s" target="_blank" rel="noreferrer">Listen to the recording <span aria-hidden="true">↗</span></a>
     <ul>

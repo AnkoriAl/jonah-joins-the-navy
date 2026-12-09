@@ -2,7 +2,7 @@
 
 A three-minute cinematic scrolling retelling of **הצוללן העברי הראשון**, created for Almog Ankori’s Book of Jonah presentation at JTS.
 
-**[Open the story](https://ankorial.github.io/jonah-joins-the-navy/)** · **[Presenter view](https://ankorial.github.io/jonah-joins-the-navy/?presenter=1#enlist)**
+**[Open the story](https://ankorial.github.io/jonah-joins-the-navy/)** · **[Presenter view](https://ankorial.github.io/jonah-joins-the-navy/?presenter=1#enlist)** · **[Research: one song, three versions](https://ankorial.github.io/jonah-joins-the-navy/afterlives/)**
 
 Scroll through seven chapters, or select **Play story** for the 180-second sequence. Brief direct Hebrew song quotations appear beside working English translations; the pair changes together with each visual beat. On phones, the languages stack vertically. Brief notes explain the Technion, kikayon, and imagined port. After the song’s research ending, the final English/Hebrew question is explicitly identified as God’s question in Jonah 4:11 and remains visible. The story has no automatic audio; narration is live, and the song recording is linked in Sources.
 
