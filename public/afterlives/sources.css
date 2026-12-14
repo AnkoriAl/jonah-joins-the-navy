@@ -1,0 +1,300 @@
+/* Bibliography and inline source notes */
+.sources > .wrap {
+  padding-block: clamp(1.5rem, 4vw, 3rem);
+}
+
+.sources-intro {
+  max-inline-size: 67ch;
+}
+
+.source-controls {
+  display: grid;
+  gap: .7rem;
+  margin-block: 1.25rem 2rem;
+  padding: clamp(.7rem, 2.1vw, 1.2rem);
+  background: var(--card);
+  border-block-start: 3px solid var(--green);
+}
+
+.source-search-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: .5rem 1rem;
+}
+
+.source-search-row input[type="search"] {
+  inline-size: 100%;
+  min-inline-size: 0;
+  min-block-size: 2.5rem;
+  padding: .45rem .75rem;
+  border: 1px solid var(--green);
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+}
+
+.source-search-row input::placeholder {
+  color: var(--quiet);
+  opacity: 1;
+  text-overflow: ellipsis;
+}
+
+.source-count {
+  color: var(--green);
+  font-size: .8rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.source-filter-row,
+.cited-in-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .35rem .45rem;
+}
+
+.src-pill {
+  max-inline-size: 100%;
+  min-block-size: max(1.85rem, var(--target-size, 24px));
+  padding: .28rem .6rem;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  background: var(--paper);
+  color: var(--ink);
+  font-size: .8rem;
+  line-height: 1.3;
+  white-space: normal;
+}
+
+.src-pill:hover {
+  border-color: var(--green);
+}
+
+.src-pill[aria-pressed="true"] {
+  border-color: var(--green);
+  background: var(--green);
+  color: var(--paper);
+}
+
+#source-list .source-group {
+  margin-block: 2.2rem;
+}
+
+#source-list .group-title {
+  margin: 0;
+  padding-block-end: .6rem;
+  border-block-end: 2px solid var(--green);
+  color: var(--green);
+  font: 600 .85rem/1.4 Noto, Arial, sans-serif;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+#source-list .source-entry,
+.citation-note .source-preview {
+  display: grid;
+  grid-template-columns: clamp(5.5rem, 14%, 8rem) minmax(0, 1fr);
+  gap: .45rem 1.2rem;
+}
+
+#source-list .source-entry {
+  padding: 1rem 0;
+  border-block-end: 1px solid var(--line);
+  scroll-margin-block: 1rem;
+}
+
+#source-list .source-entry:focus-visible,
+#source-list .source-entry:target {
+  outline: 2px solid var(--green);
+  outline-offset: 4px;
+}
+
+.source-catalogue {
+  display: grid;
+  align-content: start;
+  gap: .3rem;
+  padding-block-start: .25rem;
+}
+
+.source-catalogue .source-number {
+  color: var(--green);
+  font-size: .9rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.source-catalogue .source-kind {
+  padding: 0;
+  color: var(--quiet);
+  font-size: .72rem;
+  letter-spacing: .06em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+#source-list .source-copy h4,
+.citation-note .source-copy h3 {
+  margin: 0 0 .25rem;
+  color: var(--ink);
+  font: 400 clamp(1.25rem, 2vw, 1.55rem)/1.18 Instrument, Georgia, serif;
+  text-wrap: pretty;
+}
+
+#source-list .source-copy p,
+.citation-note .source-copy p {
+  max-inline-size: 72ch;
+  margin-block: 0 .4rem;
+  color: var(--ink);
+  font-size: .96rem;
+  line-height: 1.55;
+}
+
+#source-list .source-copy .source-meta,
+.citation-note .source-copy .source-meta {
+  color: var(--quiet);
+  font-size: .85rem;
+}
+
+#source-list .source-copy a,
+.citation-note .source-copy a,
+.citation-note .dialog-more a {
+  color: var(--green);
+  font-size: .86rem;
+  text-decoration: underline;
+  text-underline-offset: .18em;
+}
+
+.source-copy .no-link {
+  color: var(--quiet);
+  font-size: .86rem;
+}
+
+#source-list .cited-in-row {
+  grid-column: 2;
+}
+
+.cited-in-row .cited-in-label {
+  color: var(--quiet);
+  font-size: .72rem;
+  letter-spacing: .05em;
+  text-transform: uppercase;
+}
+
+.cited-in-row .cited-chip {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: max(1.55rem, var(--target-size, 24px));
+  max-inline-size: 100%;
+  padding: .15rem .45rem;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  background: var(--card);
+  color: var(--green);
+  font-size: .78rem;
+  line-height: 1.3;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.cited-in-row .cited-chip:hover {
+  border-color: var(--green);
+  background: var(--green);
+  color: var(--paper);
+}
+
+.citation-note {
+  position: static;
+  grid-column: 1 / -1;
+  flex-basis: 100%;
+  min-inline-size: 0;
+  max-inline-size: 42rem;
+  margin-block: .6rem 1rem;
+  border: 1px solid var(--line);
+  border-inline-start: 4px solid var(--green);
+  background: var(--card);
+  color: var(--ink);
+  text-align: start;
+}
+
+.citation-note .cite-pop-head {
+  position: static;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: .5rem;
+  padding: .3rem .8rem;
+  border-block-end: 1px solid var(--line);
+  background: var(--paper2);
+  color: var(--green);
+}
+
+.citation-note .cite-pop-head .eyebrow,
+.citation-note .cite-pop-head button {
+  margin: 0;
+  color: var(--green);
+}
+
+.citation-note .cite-pop-head button {
+  min-block-size: max(1.6rem, var(--target-size, 24px));
+  font-size: .8rem;
+}
+
+.citation-note #cite-pop-body {
+  padding: .85rem;
+}
+
+.citation-note .cited-in-row {
+  margin-block: .65rem;
+}
+
+.citation-note .dialog-more {
+  margin-block: .55rem 0;
+}
+
+@media screen {
+  #source-list [hidden],
+  .citation-note[hidden] {
+    display: none;
+  }
+}
+
+@media (max-width: 700px) {
+  .source-search-row {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  #source-list .source-entry,
+  .citation-note .source-preview {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .source-catalogue {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: .25rem .55rem;
+    padding: 0;
+  }
+
+  #source-list .cited-in-row {
+    grid-column: 1;
+  }
+}
+
+#source-group-picker { display: none; }
+@media screen and (max-width: 700px) {
+  .source-controls .group-buttons { display: none; }
+  #source-group-picker {
+    display: block;
+    width: 100%;
+    min-height: 44px;
+    background: var(--paper);
+    color: var(--ink);
+    border: 1px solid var(--line);
+    padding: .35rem .5rem;
+  }
+  .source-controls { gap: .5rem; margin-bottom: 1rem; }
+  #source-list .source-group { margin-block: 1.25rem; }
+}

@@ -1,0 +1,260 @@
+.compass-text-note {
+  margin: .75rem 0 0;
+}
+
+@media screen {
+  .print-only,
+  .compass-panel[hidden],
+  .story-sequence .extra[hidden],
+  .ending-states .ending-frame[hidden] {
+    display: none !important;
+  }
+}
+
+@page {
+  margin: 15mm 16mm;
+  @bottom-left {
+    content: "Jonah Joins the Navy  ·  One Song, Four Moments";
+    font: 8pt Noto, sans-serif;
+    color: #42554e;
+  }
+  @bottom-right {
+    content: counter(page) " / " counter(pages);
+    font: 8pt Noto, sans-serif;
+    color: #42554e;
+  }
+}
+
+@media print {
+  html, body, main#top {
+    block-size: auto !important;
+    min-block-size: 0 !important;
+    max-block-size: none !important;
+    display: block !important;
+    overflow: visible !important;
+    scroll-behavior: auto;
+  }
+
+  html { font-size: 11pt !important; }
+  body { background: #fff !important; }
+
+  main#top, main#top * {
+    color: #172522 !important;
+    background-color: transparent !important;
+    opacity: 1 !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+    outline: 0 !important;
+    animation: none !important;
+    transition: none !important;
+    content-visibility: visible !important;
+  }
+
+  main#top > section[hidden]:not(#across-time-stage, .no-print), main#top > footer[hidden]:not(.no-print),
+  .answer-grid > article[hidden], .answer-grid > article > h3[hidden], .question-body[hidden],
+  #source-list [hidden]:not(.no-print, .source-controls, .cited-in-row, .source-empty),
+  #inline-compass[hidden], .compass-panel[hidden] {
+    display: block !important;
+  }
+
+  body > header, nav, .no-print, .skip, .go, #across-time-stage,
+  .beside-toolbar, .beside-bridge, .beside-mobile-nav, .question-filters, .answer-index,
+  .source-controls, .source-empty, .question-empty, .cited-in-row,
+  .passage-row button, .switch, .play-round, .inline-watch,
+  .hero .button, .compare-shortcut, .sr-only, dialog, [popover] {
+    display: none !important;
+  }
+
+  main#top > section, main#top > footer {
+    min-block-size: 0 !important;
+    overflow: visible !important;
+    padding: .68rem 0 !important;
+  }
+
+  .wrap, .hero-copy, .hero-lede, .hero-question {
+    max-inline-size: none !important;
+    padding-inline: 0 !important;
+  }
+
+  .hero {
+    display: block;
+    position: static;
+    border-bottom: 1px solid #56625d;
+  }
+
+  .hero h1 { font-size: 36pt; }
+  .hero h1 br { display: none; }
+  .hero-art { display: block; }
+  .hero-art::before { display: none; }
+  .hero-art img {
+    display: block;
+    inline-size: auto;
+    max-block-size: 32mm;
+    object-fit: contain;
+    transform: none;
+    filter: none;
+    mix-blend-mode: normal;
+  }
+  .art-caption { position: static !important; }
+  .hero-years { margin-block: .45rem .65rem; }
+  .hero-credit { border-top-color: #9ca6a2; }
+
+  .song-intro > .wrap, .stop > .wrap { padding-block: .6rem; }
+  .two-col { display: block; }
+  .passage-row { padding-top: .65rem; }
+  .inline-compass { margin-top: .45rem; padding: 0; border: 0; }
+  .compass-panel { margin: 0 0 .8rem; padding: .65rem 0 0; border-top: 1px solid #56625d; }
+  .compass-head { margin-bottom: .3rem; }
+  .compass-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .4rem 1rem; }
+  .compass-takeaway { grid-column: 1 / -1; padding: 0; }
+  .compass-takeaway .compare-lens { border-inline-start: 2px solid #687b73; }
+
+  .tag {
+    border: 1px solid currentColor !important;
+    box-decoration-break: clone;
+  }
+  .tag.cand { border-style: dashed !important; }
+  .cite {
+    border-bottom: 0;
+    padding: 0;
+    white-space: normal;
+    max-inline-size: 100%;
+    overflow-wrap: anywhere;
+    font-size: .83em;
+  }
+  .cite::after { display: none; }
+  .print-citation-number, .source-number {
+    display: inline !important;
+    font-weight: 700;
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+  }
+  .print-citation-number { margin-inline-start: .24em; }
+  .source-number { margin-inline-end: .24em; }
+
+  .stop-head { margin-bottom: .6rem; }
+  .moment { padding: .75rem; border: 1px solid #65716c; }
+  .moment-grid, .moment-grid:has(.moment-card:nth-child(5)) {
+    display: block;
+  }
+  .moment-grid .moment-card, .moment-grid:has(.moment-card:nth-child(5)) .moment-card:nth-child(5) {
+    display: block;
+    border-top: 1px solid #a3ada8;
+    margin-top: .55rem;
+    padding-top: .45rem;
+  }
+  .moment-card .moment-tie { border-top-color: #a3ada8; margin-top: .3rem; }
+  .moment .note { border-top-color: #a3ada8; }
+  .artifact { max-block-size: 45mm; max-inline-size: 100%; object-fit: contain; }
+  .context, .stanza, .ending-frame { border: 1px solid #9ca6a2; }
+  .context, .stanza { margin-top: .8rem; padding: .65rem .75rem; }
+  .dates { display: block; }
+  .stanza, .ending-frame { display: block !important; }
+  .stanza-print-head, .story-sequence li, .story-sequence .extra[hidden] {
+    display: grid !important;
+    grid-template-columns: minmax(0, 5.75rem) minmax(0, 5.75rem) minmax(0, 1fr);
+    gap: .45rem;
+    padding: .3rem .35rem;
+  }
+  .story-sequence li::before { content: none; }
+  .stanza-print-head { border-bottom: 1px solid #65716c; font-size: .76rem; font-weight: 700; }
+  .stanza-print-number { font-variant-numeric: tabular-nums; display: block !important; }
+  .story-sequence .extra { border-inline-start: 2px solid #687b73; }
+  .ending-frame { padding: .65rem .75rem; margin-bottom: .45rem; }
+  .ending-quote { text-align: start; margin-bottom: .15rem; }
+
+  .answer-grid { display: block !important; }
+  .answer-grid > article { border-top: 1px solid #9ca6a2; padding: .7rem 0; }
+  .answer-grid h3 button { padding: 0; text-align: start; min-block-size: 0; }
+  .source-group { margin-top: .85rem; }
+  #source-list .source-entry { display: block !important; padding: .45rem 0; }
+  .source-entry a { overflow-wrap: anywhere; }
+
+  h1, h2, h3, h4, .compass-head, .stop-head, .context-head, .ending-top, .stanza-print-head {
+    break-after: avoid;
+  }
+  p, li { orphans: 2; widows: 2; }
+  .compass-panel, .moment-card, .beside-card, .dates li, .ending-frame, .source-entry,
+  .two-rooms article, .answer-grid > article {
+    break-inside: avoid;
+  }
+}
+
+@media print{
+  #cite-popover,.no-print,.skip,.answer-grid h3 button::after{display:none!important}
+  .answer-grid h3 button{grid-template-columns:1.8rem 1fr;font-size:1.45rem;line-height:1.25}
+  .answer-grid h3 button::before{color:#172522}
+  .answers>.wrap,.method>.wrap,.sources>.wrap{padding-block:.25rem;min-height:auto}
+  .answer-grid .question-body{padding:.45rem 0 0}
+  .question-body p:last-child,.answers .tags{margin:0}
+  .site-footer{break-inside:avoid}
+  .source-catalogue{display:flex;align-items:baseline;gap:.5rem}
+  .source-list .source-number{font-size:1rem}
+  .source-entry .source-copy h4{margin:.25rem 0}
+  .source-list .source-entry{break-inside:avoid}
+  .hero-art{break-inside:avoid}
+  .hero-years{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .hero-years a span[lang=he]{text-align:left}
+  .hero-actions-row{display:none}
+  .hero-copy h1{margin-top:0}
+  .stop-top,.block,.pairing,.method-grid{display:block}
+  .block{break-inside:avoid}
+  .stop-top .artifact-col{float:right;margin:0 0 .6rem 1rem;width:11rem;break-inside:avoid}
+  .artifact-col .artifact{aspect-ratio:auto;max-block-size:none;break-inside:avoid}
+  .book-pages,.tv-controls,.tv-lines,.tv-screen::after{display:none}
+  .television,.tv-screen,.book-cover,.sleeve,.vinyl,.vinyl-label,.broadcast,.screen-bottom{
+    display:block;position:static;transform:none;height:auto;width:auto;aspect-ratio:auto;
+    padding:0;border:0;border-radius:0;background:none;text-align:center
+  }
+  .television,.book-cover,.record-art{border:1pt solid #36544e;padding:.45rem}
+  .book-cover{border-left:4pt double #36544e}
+  .artifact h3,.tv-screen p{margin:.25rem 0;font-size:1.25rem;text-align:center;line-height:1.18;transform:none}
+  .artifact span,.artifact small,.artifact .sleeve p,.book-cover p{font-size:7pt;line-height:1.25}
+  .vinyl-label br{display:none}
+  .vinyl-label br+*{margin-left:.2rem}
+  .vinyl-label span{display:inline-block;vertical-align:middle}
+  .vinyl-label span br{display:block}
+  .vinyl-label small{margin-left:.5rem}
+  .vinyl{padding-top:.2rem;border-top:1px solid #abb;margin-top:.22rem}
+  .stop-top{display:flow-root}
+  .beside-cols{display:grid;grid-template-columns:1fr 1fr;gap:.55rem}
+  .beside-cols .then{grid-column:1/-1;padding:.35rem 0;border-top:1px solid #abb}
+  .beside-card,.stop .beside-card,.card{padding:.75rem 0;border-color:#36544e}
+  .beside-reading{margin-top:.4rem;padding-top:.4rem}
+  .method-grid h3{break-after:avoid}
+  .stanza-print-head{break-after:avoid}
+  .source-controls,.source-empty,.cited-in-row{display:none!important}
+  .eyebrow,.beside-head,.moment-head,.passage-row,.passage-label{break-after:avoid}
+  .hero {break-after:page}
+  .hero-art img{margin:1.5rem auto .4rem;max-block-size:49mm}
+  .hero-art .art-caption{text-align:center}
+  .hero-credit{border-top:1px solid #abb}
+  .hero-byline{font-size:10pt;margin:.1rem 0 .2rem}
+  .hero-print-meta{font-size:9pt;margin:0 0 .6rem;overflow-wrap:anywhere}
+  .stop .beside-card{margin:.55rem 0;padding:.45rem 0}
+  .beside-card h4{margin-bottom:.45rem}
+  .beside-cols .then{padding-bottom:0}
+  .beside-cols .he{margin:.22rem 0;line-height:1.4}
+  .then li,.dates li{padding-block:.3rem}
+  .dates li>b{display:inline;margin-inline-end:.45rem}
+  .dates li p{display:inline}
+  .then ul{margin:0}
+  .then li,.dates p,.moment-card p,.moment-card .moment-tie,.version p,.question-body p{
+    font-size:.94rem;line-height:1.43
+  }
+  .moment-card .moment-k{font-size:.75rem}
+  .beside-reading{padding-top:.4rem;line-height:1.45}
+  .stanza,.ending,.closing{break-inside:avoid}
+  .closing>.wrap{padding-block:.65rem}
+  .answer-grid .question-body{max-width:none}
+  .question-body p{margin-bottom:.35rem}
+  .source-list{line-height:1.35}
+  #source-list .source-group{margin-block:1.2rem}
+  #source-list .source-entry{padding-block:.58rem}
+  #source-list .source-catalogue{padding-top:0;float:left;line-height:1.3;margin-right:.65rem}
+  #source-list .source-copy h4{font-size:1.22rem;margin-bottom:.15rem;text-wrap:wrap}
+  #source-list .source-copy p{font-size:.95rem;max-inline-size:none;line-height:1.42;margin:0}
+  #source-list .source-copy .source-meta{font-size:.85rem;clear:both;margin-block:.12rem}
+  #source-list .source-copy p:not(.source-meta){display:inline}
+  #source-list .source-copy a,#source-list .source-copy .no-link{font-size:.81rem}
+}

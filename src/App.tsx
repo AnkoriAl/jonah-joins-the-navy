@@ -203,7 +203,7 @@ export default function App() {
   if(reduced)return <><main className="still-story">{chapters.map((chapter,i)=><section id={chapter.id} className="still-chapter" key={chapter.id}>
     <img src={asset(`poster-${chapter.id}.webp`)} alt={chapter.description}/>
     <div><span className="eyebrow">{String(i+1).padStart(2,'0')} / 07</span><h1>{i===0?'Jonah Joins the Navy':chapter.title}</h1>
-      {i===0&&<><p lang="he" dir="rtl">הצוללן העברי הראשון</p><p>Hebrew song excerpts with English translations.</p></>}
+      {i===0&&<><p lang="he" dir="rtl">הצוללן העברי הראשון</p><p>Hebrew song excerpts with English translations.</p><nav className="still-links" aria-label="Story links"><a className="still-chip" href="./afterlives/index.html" aria-description="Explore the song in Israeli society">Research <span aria-hidden="true">↗</span></a><a href="#references">Sources</a></nav></>}
       <div className="still-quotes">{chapterSongQuotes[chapter.id].map(quote=><LyricPair key={quote} quote={quote}/>)}</div>
       {i===0&&<p>The song’s destroyer is named INS Tarshish.</p>}
       {i===5&&<p>The song imagines Nineveh as a port.</p>}
@@ -227,7 +227,8 @@ export default function App() {
           <button className="play-control" onClick={play} disabled={!ready||preparing} aria-label={playing?'Pause story':'Play story'}><span className="play-symbol" aria-hidden="true">{playing?'Ⅱ':'▷'}</span>{preparing?'Preparing…':playing?'Pause':'Play story'}</button>
           {presenter&&<button onClick={()=>{pause();seek(0);reveal()}}>Restart</button>}
           <button className="chapter-control" aria-expanded={menu} aria-controls="chapter-menu" onClick={()=>{pause();setMenu(!menu);reveal()}}>{String(current+1).padStart(2,'0')} / 07 <span aria-hidden="true">⌄</span></button>
-          <a href="#references" onClick={pause}>Sources</a>
+          <a href="#references" onClick={()=>{pause();setMenu(false)}}>Sources</a>
+          <a className="transport-research" href="./afterlives/index.html" aria-description="Explore the song in Israeli society" onClick={()=>{pause();setMenu(false)}}>Research <span aria-hidden="true">↗</span></a>
           <span className="transport-progress" style={{transform:`scaleX(${time/duration})`}}/>
           {menu&&<div id="chapter-menu" className="chapter-menu">{chapters.map((chapter,i)=><button key={chapter.id} onClick={()=>jump(i)} aria-current={i===current?'step':undefined}><span>{String(i+1).padStart(2,'0')}</span>{chapter.title}</button>)}</div>}
         </nav>

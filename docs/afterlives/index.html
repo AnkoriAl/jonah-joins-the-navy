@@ -2,31 +2,36 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#162d2d">
   <meta name="description" content="Dan Almagor’s comic Jonah song beside the Book of Jonah and beside what Israel was living through each time it appeared: television in 1970, an LP in 1975, a songbook in 2012, and today.">
   <title>One Song, Four Moments · Jonah Joins the Navy</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='20' fill='%23162d2d'/%3E%3Ctext x='20' y='29' text-anchor='middle' font-family='Georgia' font-size='30' fill='%23efe8d9'%3EJ%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./sources.css">
+  <link rel="stylesheet" href="./compare.css">
+  <link rel="stylesheet" href="./print.css">
 </head>
 <body>
   <a class="skip" href="#tv">Skip to the first version</a>
 
   <header class="bar">
-    <a class="identity" href="#top" aria-label="Back to the top"><span lang="he" dir="rtl">יונה</span><span>One song,<br>four moments</span></a>
-    <nav class="stops-nav" aria-label="Sections">
-      <a href="#tv" data-era="tv"><b>1970</b><span>Television</span></a>
-      <a href="#record" data-era="record"><b>1975</b><span>The LP</span></a>
-      <a href="#book" data-era="book"><b>2012</b><span>The book</span></a>
-      <a href="#today" data-era="today"><b>Today</b><span>If it came out now</span></a>
-      <a href="#questions" data-era="questions"><b>Questions</b><span>A reader asks</span></a>
-      <a href="#method" data-era="method"><b>Method</b><span>And sources</span></a>
+    <a class="identity" href="#top" aria-label="Back to overview"><span lang="he" dir="rtl">יונה</span><span>One song,<br>four moments</span></a>
+    <nav class="destinations" aria-label="Research">
+      <a href="#top" data-page="read" aria-current="page">Read</a>
+      <a href="#compare" data-page="compare" class="enhanced">Compare</a>
+      <a href="#questions" data-page="questions">14 Questions</a>
+      <a href="#sources" data-page="sources">115 Sources</a>
     </nav>
-    <div class="bar-tools">
-      <a href="../" class="tool-link">The animated story <span aria-hidden="true">↗</span></a>
-      <button id="fullscreen" class="tool-link" aria-label="Enter full screen">⛶</button>
+    <div class="utilities">
+      <button id="listen-toggle" class="enhanced" aria-expanded="false" aria-controls="media-dock">Listen <span aria-hidden="true">▶</span></button>
+      <a class="enhanced" href="#search" aria-keyshortcuts="/" aria-label="Search all notes and sources">Search <kbd>/</kbd></a>
+      <button class="enhanced" id="print-trigger">Print</button>
+      <a class="enhanced" href="#tour/1">Tour</a>
+      <a class="story-link" href="../">Animated Story <span aria-hidden="true">↗</span></a>
     </div>
   </header>
+  <nav class="tour" hidden aria-label="Highlights tour"></nav>
 
   <main id="top">
     <!-- HERO -->
@@ -34,6 +39,8 @@
       <div class="hero-copy">
         <p class="eyebrow light">Jonah Joins the Navy · the research</p>
         <h1 id="hero-title">One song.<br>Four <em>moments.</em></h1>
+        <p class="hero-byline">Almog Ankori · BIBETH 5616, The Book of Jonah · Jewish Theological Seminary · Fall 2026 <a class="no-print" href="#method">How I know what I know <span aria-hidden="true">→</span></a></p>
+        <p class="print-only hero-print-meta">Research section of Jonah Joins the Navy · December 2026 · https://ankorial.github.io/jonah-joins-the-navy/afterlives/</p>
         <p class="hero-lede">In Dan Almagor’s comic song, Jonah son of Amittai joins the Israeli navy. The navy buys a fish in England, Jonah runs it like a submarine, and he ends up studying the kikayon at the Technion. I follow the song through the three versions I can date, on television in 1970, on an LP in 1975 and in a songbook in 2012, and set each one beside what Israel was living through. A last stop asks how it would land today. The page is for the general public, the same audience the song had.</p>
         <p class="hero-question">My question: what does the song do to the book of Jonah, and what was Israel living through each time it appeared?</p>
         <p class="hero-lede hero-answer">My answer, in short: what God appoints in the book, the state takes over in the song. The navy buys the fish and the Technion studies the kikayon. From one version to the next the song barely changes. Israel around it does, so the same lines land differently each time: the fish bought in England in 1970, Jonah asleep in a corner after October 1973, “I’ll volunteer” in 2012. At each stop I tie specific lines to what Israel was living through. The facts are documented, and the ties are my reading.</p>
@@ -51,6 +58,10 @@
       </div>
       <p class="hero-credit">Words Dan Almagor · music Albert Piamenta · sung by Arik Lavie</p>
     </section>
+
+    <nav class="chapters" aria-label="Reading sections">
+      <a href="#song">The Song</a><a href="#tv">1970</a><a href="#record">1975</a><a href="#book">2012</a><a href="#today">Today</a><a href="#method">Method</a>
+    </nav>
 
     <!-- THE SONG -->
     <section class="song-intro" id="song" aria-labelledby="song-title">
@@ -75,6 +86,7 @@
           <button data-passage="city"><i>3</i>Nineveh</button>
           <button data-passage="plant"><i>4:6–11</i>The kikayon</button>
         </div>
+        <div id="inline-compass" class="inline-compass" aria-live="polite" hidden></div>
         <div class="legend" aria-label="How claims are labelled">
           <span class="passage-label">Labels on this page</span>
           <span><span class="tag doc">Documented</span> a dated source says it</span>
@@ -658,6 +670,9 @@
       </div>
     </section>
 
+    <!-- Secondary views use the reading sections above as their source. -->
+    <section id="across-time-stage" class="across-time-stage" aria-labelledby="across-time-title" hidden></section>
+
     <!-- ANSWERS -->
     <section class="answers" id="questions" data-stop="questions" aria-labelledby="questions-title">
       <div class="wrap">
@@ -726,6 +741,11 @@
         <p class="eyebrow light">A last question</p>
         <h2 id="closing-title">If this song came out today, <em>which line would land differently?</em></h2>
         <p>The Today stop gives my answer, and it is only mine. The words wouldn’t need to change. Pick a line of your own and set it beside what Israel is living through as you read this.</p>
+        <nav class="onward go" aria-label="Where to go next">
+          <a href="#compare">Compare a line across time <span aria-hidden="true">→</span></a>
+          <a href="#questions">The 14 questions <span aria-hidden="true">→</span></a>
+          <a href="#sources">The 115 sources <span aria-hidden="true">→</span></a>
+        </nav>
       </div>
     </section>
 
@@ -740,6 +760,12 @@
       </div>
     </section>
 
+    <section class="global-search wrap no-print" id="search" aria-labelledby="search-title" hidden>
+      <div class="search-heading"><h2 id="search-title">Search</h2><button id="exit-search">Close ×</button></div>
+      <input id="query" type="search" placeholder="Search in English or Hebrew" dir="auto" aria-label="Search moments, questions and sources">
+      <p id="search-count" role="status"></p>
+      <div id="results"></div>
+    </section>
     <footer class="site-footer">
       <div class="wrap footer-inner">
         <span lang="he" dir="rtl">יונה</span>
@@ -748,7 +774,25 @@
     </footer>
   </main>
 
-  <dialog id="reading-dialog" aria-labelledby="dialog-title"><div class="dialog-top"><span id="dialog-kicker" class="eyebrow"></span><button id="close-dialog" aria-label="Close">Close <span aria-hidden="true">×</span></button></div><div id="dialog-content"></div></dialog>
+  <div id="cite-popover" class="cite-popover" popover="auto" role="region" aria-labelledby="cite-pop-title">
+    <div class="cite-pop-head">
+      <span id="cite-pop-kicker" class="eyebrow"></span>
+      <button type="button" id="close-cite-popover" aria-label="Close source note">Close <span aria-hidden="true">×</span></button>
+    </div>
+    <div id="cite-pop-body"></div>
+  </div>
+
+  <aside id="media-dock" class="no-print" aria-label="Recordings and stanza map" hidden>
+    <div class="player-head">
+      <select id="track" aria-label="Recording"><option value="clip">1970 · TV clip</option><option value="program">1970 · Programme</option><option value="upload">1975 · LP</option></select>
+      <button id="map-toggle" aria-expanded="false" aria-controls="stanza-map">Stanzas</button>
+      <button id="minimize-player" aria-label="Minimize player">−</button>
+      <button id="close-player" aria-label="Close player">×</button>
+    </div>
+    <div id="recording"></div>
+    <nav id="stanza-map" aria-label="Seven stanzas and refrain" hidden></nav>
+  </aside>
+  <div id="live-announcer" class="sr-only" aria-live="polite" aria-atomic="true"></div>
   <script type="module" src="./app.js"></script>
 </body>
 </html>
