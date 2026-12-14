@@ -34,7 +34,7 @@ dialog.addEventListener('click', event => {
 $('#close-dialog').addEventListener('click', closePanel);
 
 /* ---------- Sources ---------- */
-const recommended = id => /Dr\. Enlow/.test(sources[id].meta);
+const recommended = id => /recommended by my course instructor/.test(sources[id].meta);
 function sourceEntry(id, {heading = 'h3'} = {}){
   const s = sources[id];
   if(!s) return '';
@@ -42,7 +42,7 @@ function sourceEntry(id, {heading = 'h3'} = {}){
     ? `<a href="${esc(s.href)}" target="_blank" rel="noopener noreferrer">Open the source${s.href.includes('instructure.com') ? ' (JTS sign-in)' : ''} ↗</a>`
     : `<span class="no-link">Print or archive copy; no public link</span>`;
   return `<article class="source-entry" id="src-${esc(id)}">
-    <p class="source-kind">${s.kind === 'primary' ? 'Primary' : 'Scholarship'}${recommended(id) ? ' · recommended' : ''}</p>
+    <p class="source-kind">${s.kind === 'primary' ? 'Primary' : s.kind === 'news' ? 'News report' : 'Scholarship'}${recommended(id) ? ' · recommended' : ''}</p>
     <div><${heading}>${txt(s.title)}</${heading}><p class="source-meta">${txt(s.meta)}</p><p>${txt(s.text)}</p>${link}</div>
   </article>`;
 }
