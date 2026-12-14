@@ -374,6 +374,10 @@ dialog::backdrop{background:#0a2225c4;backdrop-filter:blur(4px)}
 .moment-k{font:600 .7rem/1.4 Noto,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--acid);margin:0 0 .5rem}
 .moment-card p{font-size:.96rem;line-height:1.6;color:#eef0e6}
 .moment-card p:last-child{margin-bottom:.6rem}
+.moment-card{display:flex;flex-direction:column}
+.moment-card .moment-tie{margin-top:auto;padding-top:.75rem;border-top:1px dashed #ffffff55;font-size:.93rem;color:#fff}
+.moment-card p:not(.moment-k):not(.moment-tie){margin-bottom:.9rem}
+.moment-tie-k{display:block;font:600 .64rem/1.4 Noto,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--acid);margin-bottom:.3rem}
 .moment .cite{color:var(--acid);border-bottom-color:#d8e68c80}
 .moment .cite:hover{color:#fff}
 .moment .note{color:#bccbbf;margin:.8rem 0 0;padding-top:.9rem;border-top:1px solid #ffffff38;max-width:60rem}
@@ -432,7 +436,7 @@ dialog::backdrop{background:#0a2225c4;backdrop-filter:blur(4px)}
 }
 @media print{
   .moment{background:#fff;color:#000;border:1px solid #999;padding:1rem}
-  .moment .eyebrow,.moment-k,.moment .cite,.moment-lede,.moment-card p,.moment .note,.moment [lang=he]{color:#000}
+  .moment .eyebrow,.moment-k,.moment .cite,.moment-lede,.moment-card p,.moment-card .moment-tie,.moment-tie-k,.moment .note,.moment [lang=he]{color:#000}
   .moment-card,.beside-card,.two-rooms article{break-inside:avoid}
   .stop.today{background:#fff}
 }
