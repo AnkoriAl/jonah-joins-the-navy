@@ -18,7 +18,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;-webki
 button:focus-visible,a:focus-visible{outline:3px solid #b0c363;outline-offset:4px}
 [lang=he]{font-family:Hebrew,Noto,sans-serif}
 span[lang=he]{white-space:nowrap}
-.block blockquote span[lang=he],.ending-quote span[lang=he]{white-space:normal}
+.block blockquote span[lang=he],.ending-quote span[lang=he],.source-entry span[lang=he]{white-space:normal}
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .skip{position:fixed;top:-100px;left:10px;background:var(--acid);padding:.6rem 1rem;z-index:100}
 .skip:focus{top:10px}
